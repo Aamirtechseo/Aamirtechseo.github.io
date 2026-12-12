@@ -71,9 +71,10 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,10,10,.92);backdrop-f
 .hero .sub{color:#c9c9c9;font-size:17.5px;max-width:640px;margin-bottom:18px}
 .hero .sub2{color:var(--muted);max-width:640px;margin-bottom:38px}
 .hero-cta{display:flex;gap:14px;flex-wrap:wrap}
-.hero-proof{display:flex;gap:34px;flex-wrap:wrap;margin-top:46px;padding-top:30px;border-top:1px solid var(--line)}
-.hero-proof div b{font-family:"Oswald";font-size:27px;display:block;line-height:1.1}
-.hero-proof div span{font-size:12.5px;color:var(--muted2);text-transform:uppercase;letter-spacing:.1em;font-weight:600}
+.hero-proof{display:grid;grid-template-columns:repeat(4,auto);justify-content:space-between;gap:22px;margin-top:46px;padding-top:30px;border-top:1px solid var(--line)}
+.hero-proof div{min-width:0}
+.hero-proof div b{font-family:"Oswald";font-size:27px;display:block;line-height:1.1;white-space:nowrap}
+.hero-proof div span{font-size:11.5px;color:var(--muted2);text-transform:uppercase;letter-spacing:.08em;font-weight:600;display:block;line-height:1.45}
 
 /* GBP card visual */
 .gbp-wrap{position:relative;max-width:460px;justify-self:end;width:100%;margin-bottom:70px}
@@ -268,6 +269,7 @@ tr:last-child td{border-bottom:0}
   .stat-band div{border-bottom:1px solid var(--line)}
   .card{padding:32px 26px}
   .hero{padding:52px 0 68px}
+  .hero-proof{grid-template-columns:1fr 1fr;justify-content:start;gap:26px 20px}
   .hero-cta .btn{width:100%;justify-content:center}
   .cta-row .btn{width:100%;justify-content:center}
   .foot-grid{grid-template-columns:1fr;gap:34px}
