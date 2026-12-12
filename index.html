@@ -170,6 +170,7 @@ header{position:sticky;top:0;z-index:60;background:rgba(10,10,10,.92);backdrop-f
 .reviews-more{margin-top:26px;color:var(--muted2);font-size:14.5px}
 .reviews-more a{color:var(--lime);font-weight:700}
 .reviews-more a:hover{color:var(--lime2)}
+.swipe-hint{display:none}
 
 /* Pricing */
 .price-toggle{display:inline-flex;border:1px solid var(--line2);border-radius:999px;padding:5px;gap:5px;margin-bottom:44px;background:var(--panel)}
@@ -281,6 +282,10 @@ tr:last-child td{border-bottom:0}
   .price-toggle{width:100%}
   .price-toggle button{flex:1;padding:11px 8px;font-size:13px;line-height:1.35}
   .wa-float{right:14px;padding:14px 18px}
+  .grid3.reviews-grid{display:flex;flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;-webkit-overflow-scrolling:touch;gap:16px;padding-bottom:8px;scrollbar-width:none;-ms-overflow-style:none}
+  .grid3.reviews-grid::-webkit-scrollbar{display:none}
+  .reviews-grid .review{flex:0 0 85%;scroll-snap-align:start}
+  .swipe-hint{display:block;text-align:center;color:var(--muted2);font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;margin-top:14px}
 }
 </style>
 </head>
@@ -509,7 +514,7 @@ tr:last-child td{border-bottom:0}
         <h2>Rated 5.0 Stars <span class="lime">on Google</span></h2>
         <p class="lead">Reviews from Muhammad Aamir's Google Business Profile in Karachi — the same profile local clients find when they search for an SEO expert in Karachi.</p>
       </div>
-      <div class="grid3">
+      <div class="grid3 reviews-grid">
         <article class="review"><span class="stars">★★★★★</span><p>I'm a social media marketer, and I got help from Muhammad Aamir for technical fixes on my website. He is very professional, quick to respond, and solves the issues effectively.</p><footer><span class="ava">O</span><div><b>osama hammad</b><span>Google review · 10 Sept 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p style="color:var(--muted);font-style:italic">Rated 5 stars on Google</p><footer><span class="ava">O</span><div><b>Osama arshad</b><span>Google review · 9 Sept 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p>I recently took services of Muhammad Aamir for my website Audit. He Audited my website very professionally and explain the areas for improvement. I am really satisfied with his findings.</p><footer><span class="ava">M</span><div><b>Muhammad Ashfaq</b><span>Google review · 31 Aug 2025</span></div></footer></article>
@@ -517,6 +522,7 @@ tr:last-child td{border-bottom:0}
         <article class="review"><span class="stars">★★★★★</span><p>As a web developer, I had the opportunity to work with Muhammad Aamir on several projects, and I must say his Technical SEO expertise is outstanding. He quickly identified and fixed critical issues affecting website performance, indexing, and speed. His in-depth audits and clear recommendations made my development work much easier, and the results were visible in improved rankings and smoother site performance. Aamir is highly professional, detail-oriented, and always available when needed. I strongly recommend him to anyone looking for a reliable Technical SEO expert.</p><footer><span class="ava">A</span><div><b>Asad Work</b><span>Google review · 21 Aug 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p>Recently I worked with Muhammad Aamir.He performed technical SEO on my site and fixed many technical issues.My site ranking improved a lot after his work.I always recommend him as one of the best technical SEO experts in Karachi.</p><footer><span class="ava">A</span><div><b>ALI SHAH JAHAN</b><span>Google review · 16 Aug 2025</span></div></footer></article>
       </div>
+      <p class="swipe-hint" aria-hidden="true">Swipe to see all reviews &#8594;</p>
       <p class="reviews-more"><a href="https://share.google/2o6rjpvQ92aX9Bsh2" target="_blank" rel="noopener">Read all reviews on Google →</a> · 5.0 stars from 6 Google reviews on "Muhammad Aamir | Technical SEO Expert", Karachi.</p>
     </div>
   </section>
@@ -950,7 +956,7 @@ tr:last-child td{border-bottom:0}
         <p class="kicker">Client Reviews</p>
         <h2>What Clients <span class="lime">Say on Google</span></h2>
       </div>
-      <div class="grid3">
+      <div class="grid3 reviews-grid">
         <article class="review"><span class="stars">★★★★★</span><p>I'm a social media marketer, and I got help from Muhammad Aamir for technical fixes on my website. He is very professional, quick to respond, and solves the issues effectively.</p><footer><span class="ava">O</span><div><b>osama hammad</b><span>Google review · 10 Sept 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p style="color:var(--muted);font-style:italic">Rated 5 stars on Google</p><footer><span class="ava">O</span><div><b>Osama arshad</b><span>Google review · 9 Sept 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p>I recently took services of Muhammad Aamir for my website Audit. He Audited my website very professionally and explain the areas for improvement. I am really satisfied with his findings.</p><footer><span class="ava">M</span><div><b>Muhammad Ashfaq</b><span>Google review · 31 Aug 2025</span></div></footer></article>
@@ -958,6 +964,7 @@ tr:last-child td{border-bottom:0}
         <article class="review"><span class="stars">★★★★★</span><p>As a web developer, I had the opportunity to work with Muhammad Aamir on several projects, and I must say his Technical SEO expertise is outstanding. He quickly identified and fixed critical issues affecting website performance, indexing, and speed. His in-depth audits and clear recommendations made my development work much easier, and the results were visible in improved rankings and smoother site performance. Aamir is highly professional, detail-oriented, and always available when needed. I strongly recommend him to anyone looking for a reliable Technical SEO expert.</p><footer><span class="ava">A</span><div><b>Asad Work</b><span>Google review · 21 Aug 2025</span></div></footer></article>
         <article class="review"><span class="stars">★★★★★</span><p>Recently I worked with Muhammad Aamir.He performed technical SEO on my site and fixed many technical issues.My site ranking improved a lot after his work.I always recommend him as one of the best technical SEO experts in Karachi.</p><footer><span class="ava">A</span><div><b>ALI SHAH JAHAN</b><span>Google review · 16 Aug 2025</span></div></footer></article>
       </div>
+      <p class="swipe-hint" aria-hidden="true">Swipe to see all reviews &#8594;</p>
       <p class="reviews-more"><a href="https://share.google/2o6rjpvQ92aX9Bsh2" target="_blank" rel="noopener">Read all reviews on Google →</a> · 5.0 stars from 6 Google reviews on "Muhammad Aamir | Technical SEO Expert", Karachi.</p>
     </div>
   </section>
