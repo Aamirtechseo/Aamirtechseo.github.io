@@ -79,10 +79,10 @@
 .card h2{font-size:23px;margin-bottom:15px}
 .plan h2{font-size:21px}
 .contact-card h2{font-size:22px;margin-bottom:16px}
-.social-row{display:flex;gap:12px;margin-top:20px}
-.social-row a{width:42px;height:42px;border:1px solid rgba(166,226,46,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#a6e22e;transition:background .2s,color .2s}
-.social-row a:hover{background:#a6e22e;color:#0e1403}
-.social-row svg{width:21px;height:21px}
+.foot-grid .social-row{display:flex;gap:12px;margin-top:20px}
+.foot-grid .social-row a{width:42px;height:42px;min-height:42px;padding:0;flex:0 0 42px;border:1px solid rgba(166,226,46,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#a6e22e;transition:background .2s,color .2s}
+.foot-grid .social-row a:hover{background:#a6e22e;color:#0e1403}
+.foot-grid .social-row svg{width:21px;height:21px;display:block;margin:auto}
 #back-top{position:fixed;left:20px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;width:50px;height:50px;border-radius:50%;border:1px solid rgba(166,226,46,.5);background:#101408;color:#a6e22e;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s,color .2s;box-shadow:0 14px 34px rgba(0,0,0,.5)}
 #back-top.show{opacity:1;pointer-events:auto;transform:none}
 #back-top:hover{background:#a6e22e;color:#0e1403}
