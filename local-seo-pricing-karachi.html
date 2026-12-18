@@ -128,6 +128,16 @@
 .card h2{font-size:23px;margin-bottom:15px}
 .plan h2{font-size:21px}
 .contact-card h2{font-size:22px;margin-bottom:16px}
+.social-row{display:flex;gap:12px;margin-top:20px}
+.social-row a{width:42px;height:42px;border:1px solid rgba(166,226,46,.45);border-radius:50%;display:flex;align-items:center;justify-content:center;color:#a6e22e;transition:background .2s,color .2s}
+.social-row a:hover{background:#a6e22e;color:#0e1403}
+.social-row svg{width:21px;height:21px}
+#back-top{position:fixed;left:20px;bottom:calc(20px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));z-index:70;width:50px;height:50px;border-radius:50%;border:1px solid rgba(166,226,46,.5);background:#101408;color:#a6e22e;display:flex;align-items:center;justify-content:center;cursor:pointer;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s,background .2s,color .2s;box-shadow:0 14px 34px rgba(0,0,0,.5)}
+#back-top.show{opacity:1;pointer-events:auto;transform:none}
+#back-top:hover{background:#a6e22e;color:#0e1403}
+#back-top svg{width:22px;height:22px}
+@media(max-width:640px){#back-top{left:14px;width:46px;height:46px}}
+
 </style>
 <title>Local SEO Packages &amp; Pricing in Karachi | Aamir Local SEO</title>
 <meta name="description" content="Local SEO packages and pricing in Karachi, plus one-time Technical SEO add-ons. No lock-in contracts. Start with a free GBP audit on WhatsApp." />
@@ -592,6 +602,12 @@ tr:last-child td{border-bottom:0}
       <div>
         <a class="logo" href="/" data-nav="home"><span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 36 46" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="MA map pin logo" shape-rendering="geometricPrecision"><path d="M18 2C9.7 2 3 8.7 3 17C3 28.6 18 44 18 44C18 44 33 28.6 33 17C33 8.7 26.3 2 18 2Z" fill="#a6e22e"/><text x="18" y="22.4" text-anchor="middle" font-family="Oswald, sans-serif" font-weight="700" font-size="13.5" letter-spacing=".5" fill="#0e1403">MA</text></svg></span><span class="logo-text"><b>Local SEO</b><span>By Muhammad Aamir</span></span></a>
         <p>Aamir Local SEO by Muhammad Aamir, Local SEO expert in Karachi. Google Business Profile optimization, Google Maps rankings, citations and reviews, backed by Technical SEO expertise, proven on his own 5.0-star profile.</p>
+<div class="social-row">
+<a href="https://share.google/2o6rjpvQ92aX9Bsh2" target="_blank" rel="noopener" aria-label="Muhammad Aamir on Google Business Profile" title="Google Business Profile"><svg viewBox="0 0 24 24" aria-hidden="true"><text x="12" y="17" text-anchor="middle" font-family="Public Sans,sans-serif" font-weight="800" font-size="14" fill="currentColor">G</text></svg></a>
+<a href="https://www.facebook.com/MuhammadAamirLocalSEOExpert/" target="_blank" rel="noopener" aria-label="Muhammad Aamir on Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 21v-7h2.4l.4-3h-2.8V9.1c0-.9.3-1.5 1.6-1.5h1.3V4.9c-.3 0-1.1-.1-2-.1-2 0-3.4 1.2-3.4 3.5V11H8.5v3H11v7h2.5z"/></svg></a>
+<a href="https://www.linkedin.com/in/muhammad-aamir-local-seo-expert/" target="_blank" rel="noopener" aria-label="Muhammad Aamir on LinkedIn" title="LinkedIn"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M6.9 8.6H4.2V20h2.7V8.6zM5.5 7.3a1.6 1.6 0 1 0 0-3.2 1.6 1.6 0 0 0 0 3.2zM20 13.4c0-3-1.6-4.9-4.1-4.9-1.5 0-2.4.8-2.9 1.5V8.6H10.3V20H13v-5.9c0-1.2.5-2 1.7-2 1.1 0 1.6.8 1.6 2V20H20v-6.6z"/></svg></a>
+<a href="https://www.reddit.com/user/MuhammadAamirSEO/" target="_blank" rel="noopener" aria-label="Muhammad Aamir on Reddit" title="Reddit"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="14" r="6.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="9.6" cy="13.4" r="1.15" fill="currentColor"/><circle cx="14.4" cy="13.4" r="1.15" fill="currentColor"/><path d="M9.4 16.6c.8.7 4.4.7 5.2 0" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/><path d="M12.6 8.2l1-3.4 3.2.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><circle cx="17.6" cy="5.4" r="1.5" fill="currentColor"/></svg></a>
+</div>
       </div>
       <div>
         <div class="footer-head">Pages</div>
@@ -632,7 +648,9 @@ tr:last-child td{border-bottom:0}
   WhatsApp
 </a>
 
-<script>
+
+<button id="back-top" aria-label="Back to top" title="Back to top"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V6M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+<script>(function(){var b=document.getElementById("back-top");function t(){b.classList.toggle("show",window.scrollY>600);}window.addEventListener("scroll",t,{passive:true});t();b.addEventListener("click",function(){window.scrollTo({top:0,behavior:"smooth"});});})();</script><script>
 document.getElementById("burger").addEventListener("click", function(){
   var m = document.getElementById("mobileMenu");
   var open = m.classList.toggle("open");
